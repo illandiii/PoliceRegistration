@@ -1,0 +1,9 @@
+[package]
+name = "verify-registration"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+viper-loader = { path = "../.build/viper/crates/viper-loader" }
+viper-layout = { path = "../.build/viper/crates/viper-layout" }

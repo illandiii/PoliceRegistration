@@ -1,0 +1,61 @@
+{
+  "build": "1.0.2.1",
+  "name": "Valiant Tempesta",
+  "model": "tempesta",
+  "model_id": "0x1044926F",
+  "archetype": "0xC5DFEB180225A12A",
+  "police_spec": "0xBADBDC96",
+  "police_configuration": 3,
+  "named_preset": "tempesta_excon_police_oceanbeach_preset1",
+  "named_preset_id": "0x1F500350",
+  "kerosene_candidate": "0xAA5C6802",
+  "roof": "cmn_siren_roofbar1_01",
+  "parts": {
+    "siren_sound": "0xE98F6CA0",
+    "light_patterns": "0xECEABCD5",
+    "livery": "0x37691CAD",
+    "roof_bar": "0x5D95D924",
+    "standout": "0xF9B66459",
+    "radio": "0x4FD248B1",
+    "plate": "0x8B99F1D5",
+    "rims": "0x3074256E",
+    "tires": "0x56544852"
+  },
+  "references": [
+    "https://github.com/NotHGM/save-garage/blob/ebad89a7f68daa5a670082b6d8c63e228e199aa1/engine/garagepolicevariants.py#L141-L181",
+    "https://github.com/NotHGM/save-garage/blob/ebad89a7f68daa5a670082b6d8c63e228e199aa1/engine/garagepolicekit.py#L41-L49",
+    "https://github.com/ACDevkit/Kerosene/blob/c5e0897c3905ed29cdff0ec25c53644d6752c7ee/data/vehicles.txt#L358",
+    "https://github.com/ACDevkit/Kerosene/blob/c5e0897c3905ed29cdff0ec25c53644d6752c7ee/src/siren.cpp",
+    "https://github.com/NotHGM/save-garage/issues/202",
+    "https://github.com/ACDevkit/Kerosene/blob/main/src/vehmods.cpp",
+    "https://github.com/shyncf-source/gta6-runtime-hashes/blob/main/data/items/vehicle_mods.tsv",
+    "https://gtatown.com/garage/vehicles/pegassi-tempesta"
+  ],
+  "standard_spec": "0xC26DB349",
+  "standard_spec_item": "0x30261540",
+  "registration_quote": 38750,
+  "observed_registered_preset": "0xC88C943D",
+  "default_live_label": "0x1044926F",
+  "localized_labels": [
+    "0x1A685B97",
+    "0x57A501E7",
+    "0xF7377A50"
+  ],
+  "catalog_examples": {
+    "canards": {
+      "0x0CBFF54B": "Angled Canards",
+      "0x77524E5A": "Bolt-on Canards",
+      "0xBB82D9DA": "Angular Double Canards"
+    },
+    "splitters": {
+      "0xB30411A3": "Custom Splitter w/ Winglets",
+      "0xABA2F331": "Street Splitter",
+      "0x815CAD49": "Splitter w/ Bolted Winglets"
+    },
+    "front_side_window_tints": [
+      "0x2B1C3691",
+      "0x3D6B5B2B",
+      "0x2FA4BF9E"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+[package]
+name = "police-registration"
+version = "1.0.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "police_registration"
+crate-type = ["cdylib"]
+test = false
+doctest = false
+
+[dependencies]
+viper = { path = ".build/viper/crates/viper" }
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
